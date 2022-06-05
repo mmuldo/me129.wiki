@@ -5,5 +5,3 @@ One of the unique features of our robot is our heavy use of Objected Oriented Pr
 Additionally, we created a visualization function that mapped onto a grid where the robot had traversed and created a 2D map of the grid as how the robot currently understands the map. Additionally, this visualization map was color coded to highlight which roads were blocked, non-existant, available, and those that still needed to be searched.
 
 Furthermore, we 3D printed our own axels for the robot because we were having some issues with the given axels. This is because our axels would constantly slip out of the chassis or get bumped into a slightly different position which would caused the robot to not have consistent turns or speed. As such we found that we were able to fix this problem by printing our own axels to use.
-
-TODO: Ultrasonic.py documentation??
