@@ -2,6 +2,8 @@ The code running our robot can be divided into three main sections: navigation, 
 
 One of the unique features of our robot is our heavy use of Objected Oriented Programming for its codebase. We thought it would be the best approach to have many functions and classes to isolate each task and requirement the robot needed to do. While this made the code base somewhat larger and required further documentation to keep track of all of the different functions, it allowed us to modularize the code which made it easier to debug and test specific functionalities of the robot. In addition to this, we created a specific class called Testing to test out problem areas in the code. This allowed us to check off specific functionalities and ensure their were no code regressions when adding new functionalities.
 
-Additionally, we 3D printed our own axels for the robot because we were having some issues with the given axels. This is because our axels would constantly slip out of the chassis or get bumped into a slightly different position which would caused the robot to not have consistent turns or speed. As such we found that we were able to fix this problem by printing our own axels to use.
+Additionally, we created a visualization function that mapped onto a grid where the robot had traversed and created a 2D map of the grid as how the robot currently understands the map. Additionally, this visualization map was color coded to highlight which roads were blocked, non-existant, available, and those that still needed to be searched.
+
+Furthermore, we 3D printed our own axels for the robot because we were having some issues with the given axels. This is because our axels would constantly slip out of the chassis or get bumped into a slightly different position which would caused the robot to not have consistent turns or speed. As such we found that we were able to fix this problem by printing our own axels to use.
 
 TODO: Ultrasonic.py documentation??
